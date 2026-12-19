@@ -166,30 +166,30 @@ Interesse em front-end, desenvolvimento mobile, integração de sistemas, acessi
 <table>
 <tr>
     <td width="50%">
-      <a href="https://github.com/joaoaugusto-dev/amigo-secreto"><strong>amigo-secreto</strong></a>
-      <p>Repositório Geral</p>
-      <img src="https://img.shields.io/github/last-commit/joaoaugusto-dev/amigo-secreto?style=flat-square&color=6D28D9&labelColor=1F103A&label=%C3%9Altimo%20commit" alt="Último commit em amigo-secreto" />
-      <img src="https://img.shields.io/github/languages/top/joaoaugusto-dev/amigo-secreto?style=flat-square&color=4C1D95&labelColor=1F103A" alt="Linguagem principal de amigo-secreto" />
+      <a href="https://github.com/joaoaugusto-dev/helpdesk-web"><strong>helpdesk-web</strong></a>
+      <p>HelpDesk Web - sistema de chamados em React + TypeScript com API NodeJS</p>
+      <img src="https://img.shields.io/github/last-commit/joaoaugusto-dev/helpdesk-web?style=flat-square&color=6D28D9&labelColor=1F103A&label=%C3%9Altimo%20commit" alt="Último commit em helpdesk-web" />
+      <img src="https://img.shields.io/github/languages/top/joaoaugusto-dev/helpdesk-web?style=flat-square&color=4C1D95&labelColor=1F103A" alt="Linguagem principal de helpdesk-web" />
     </td>
+    <td width="50%">
+      <a href="https://github.com/joaoaugusto-dev/guaxim-hub"><strong>guaxim-hub</strong></a>
+      <p>Site da Guaxim (guaxim.com): projetos, blog e identidade própria, em Astro estático com nginx.</p>
+      <img src="https://img.shields.io/github/last-commit/joaoaugusto-dev/guaxim-hub?style=flat-square&color=6D28D9&labelColor=1F103A&label=%C3%9Altimo%20commit" alt="Último commit em guaxim-hub" />
+      <img src="https://img.shields.io/github/languages/top/joaoaugusto-dev/guaxim-hub?style=flat-square&color=4C1D95&labelColor=1F103A" alt="Linguagem principal de guaxim-hub" />
+    </td>
+  </tr>
+<tr>
     <td width="50%">
       <a href="https://github.com/joaoaugusto-dev/my-cash"><strong>my-cash</strong></a>
       <p>App de finanças (Flutter mobile/web) com backend Nest.js e Supabase; autenticação Email/Google, arquitetura MVVM, chat agent com LLM + Whisper para texto/áudio, Vector Search para consultas, dashboards de gastos, gestão de cartões, notificações e insights.</p>
       <img src="https://img.shields.io/github/last-commit/joaoaugusto-dev/my-cash?style=flat-square&color=6D28D9&labelColor=1F103A&label=%C3%9Altimo%20commit" alt="Último commit em my-cash" />
       <img src="https://img.shields.io/github/languages/top/joaoaugusto-dev/my-cash?style=flat-square&color=4C1D95&labelColor=1F103A" alt="Linguagem principal de my-cash" />
     </td>
-  </tr>
-<tr>
     <td width="50%">
       <a href="https://github.com/joaoaugusto-dev/portfolio"><strong>portfolio</strong></a>
       <p>Repositório do meu site de portfólio pessoal. Aqui compartilho meus projetos, habilidades e informações de contato. O site foi criado para apresentar meu trabalho de forma profissional e organizada.</p>
       <img src="https://img.shields.io/github/last-commit/joaoaugusto-dev/portfolio?style=flat-square&color=6D28D9&labelColor=1F103A&label=%C3%9Altimo%20commit" alt="Último commit em portfolio" />
       <img src="https://img.shields.io/github/languages/top/joaoaugusto-dev/portfolio?style=flat-square&color=4C1D95&labelColor=1F103A" alt="Linguagem principal de portfolio" />
-    </td>
-    <td width="50%">
-      <a href="https://github.com/joaoaugusto-dev/PI-2026.2"><strong>PI-2026.2</strong></a>
-      <p>Sistema web de controle de retirada e devolução de ferramentas do almoxarifado da Soufer — PI 2026.2 (ODS 9).</p>
-      <img src="https://img.shields.io/github/last-commit/joaoaugusto-dev/PI-2026.2?style=flat-square&color=6D28D9&labelColor=1F103A&label=%C3%9Altimo%20commit" alt="Último commit em PI-2026.2" />
-      <img src="https://img.shields.io/github/languages/top/joaoaugusto-dev/PI-2026.2?style=flat-square&color=4C1D95&labelColor=1F103A" alt="Linguagem principal de PI-2026.2" />
     </td>
   </tr>
 <tr>
